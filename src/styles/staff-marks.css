@@ -1,0 +1,174 @@
+/* ==================================
+   STAFF MARKS ENTRY PAGE
+================================== */
+
+.marks-entry-container {
+  padding: 16px 0;
+  background: #f9fafb;
+}
+
+/* Header */
+.marks-header {
+  padding: 0 16px 12px;
+}
+
+.marks-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* =========================
+   STAFF INFO BAR
+========================= */
+
+.staff-info-bar {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed);
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+/* =========================
+   STAT CARDS
+========================= */
+
+.marks-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.stat-box {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.stat-box h4 {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.stat-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+/* =========================
+   MARKS ENTRY TABLE
+========================= */
+
+.marks-entry-wrapper {
+  margin: 0 16px 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.marks-entry-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.marks-entry-table thead {
+  background: #eef2ff;
+}
+
+.marks-entry-table th,
+.marks-entry-table td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.roll-no {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.marks-input {
+  width: 80px;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+}
+
+/* =========================
+   MARKS BADGE
+========================= */
+
+.marks-badge {
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-weight: 600;
+  background: #e5e7eb;
+}
+
+.marks-badge.filled {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.marks-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+}
+
+.btn-save-marks {
+  background: #4f46e5;
+  color: white;
+}
+
+.btn-download-excel {
+  background: #16a34a;
+  color: white;
+}
+
+.btn-download-pdf {
+  background: #dc2626;
+  color: white;
+}
+
+.btn-clear-marks {
+  background: #6b7280;
+  color: white;
+}
+
+.btn-save-marks,
+.btn-download-excel,
+.btn-download-pdf,
+.btn-clear-marks {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .staff-info-bar {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

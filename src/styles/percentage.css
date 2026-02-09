@@ -1,0 +1,105 @@
+/* =========================
+   FORCE VISIBILITY BELOW HEADER
+========================= */
+
+.dashboard-content.percentage-page {
+  padding-top: 120px !important;   /* 🔥 HEADER OVERLAP FIX */
+}
+
+/* =========================
+   PERCENTAGE PAGE
+========================= */
+
+.percentage-page {
+  padding: 16px 20px;
+  background: #f9fafb;
+  box-sizing: border-box;
+}
+
+.percentage-page h1 {
+  margin: 0 0 20px 0;
+  color: #1f2937;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   MONTH SELECT
+========================= */
+
+.month-select {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f3f4f6;
+  border-radius: 6px;
+}
+
+.month-select label {
+  font-weight: 600;
+  margin-right: 10px;
+  color: #374151;
+}
+
+.month-select input {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* =========================
+   STATS CARDS
+========================= */
+
+.stats-cards {
+  display: flex;
+  gap: 20px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  padding: 20px 30px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  min-width: 200px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.green { background: #22c55e; }
+.red { background: #ef4444; }
+.blue { background: #4f46e5; }
+
+/* =========================
+   BAR CHART
+========================= */
+
+.bar-chart {
+  margin: 40px 0;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.bar-chart h3 {
+  margin: 0 0 20px 0;
+  color: #1f2937;
+}
+
+.bar {
+  height: 40px;
+  margin-bottom: 15px;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.present-bar { background: #22c55e; }
+.absent-bar { background: #ef4444; }

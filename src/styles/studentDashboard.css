@@ -1,0 +1,146 @@
+/* =========================
+   STUDENT DASHBOARD PAGE
+========================= */
+
+.subject-info {
+  padding: 0 20px;
+  margin-bottom: 25px;
+}
+
+.subject-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+.subject-info span {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+/* =========================
+   SECTION CARDS
+========================= */
+
+.section {
+  background: #ffffff;
+  margin: 0 20px 30px;
+  padding: 18px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.section h2 {
+  margin: 0 0 14px 0;
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table thead {
+  background: #eef2ff;
+}
+
+.data-table th {
+  padding: 10px 12px;
+  font-size: 14px;
+  text-align: left;
+  color: #374151;
+  font-weight: 600;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.data-table td {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #1f2937;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.data-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* =========================
+   ATTENDANCE BAR
+========================= */
+
+.attendance-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.percentage-bar {
+  width: 100%;
+  background: #e5e7eb;
+  height: 24px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.percentage-fill {
+  height: 100%;
+  line-height: 24px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+}
+
+.percentage-fill.good {
+  background: #22c55e;
+}
+
+.percentage-fill.poor {
+  background: #ef4444;
+}
+
+/* =========================
+   ATTENDANCE BADGES
+========================= */
+
+.attendance-safe {
+  background: #dcfce7;
+  color: #166534;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.attendance-warning {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .section {
+    margin: 0 12px 24px;
+    padding: 14px;
+  }
+
+  .data-table th,
+  .data-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+}

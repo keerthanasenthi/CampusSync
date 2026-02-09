@@ -1,70 +1,167 @@
-# Getting Started with Create React App
+# Smart Attendance System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application for managing student attendance with role-based access control.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Authentication**: JWT-based login for students, faculty, and admins
+- **Role-based Access**: Different dashboards and permissions for each user type
+- **Subject Management**: Create and manage subjects
+- **Attendance Tracking**: Mark and view attendance records
+- **User Management**: Admin can manage users
 
-### `npm start`
+## Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- JWT Authentication
+- bcryptjs for password hashing
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Frontend
+- React
+- React Router
+- Axios for API calls
+- CSS for styling
 
-### `npm test`
+## Setup Instructions
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Prerequisites
+- Node.js (v14 or higher)
+- MongoDB
+- npm or yarn
 
-### `npm run build`
+### Backend Setup
+1. Navigate to the Backend directory:
+   ```
+   cd Backend
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Install dependencies:
+   ```
+   npm install
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Create a `.env` file in the Backend directory with the following variables:
+   ```
+   MONGO_URI=mongodb://localhost:27017/smart-attendance
+   JWT_SECRET=your_jwt_secret_key
+   PORT=5000
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. Start MongoDB service
 
-### `npm run eject`
+5. Start the backend server:
+   ```
+   npm start
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Frontend Setup
+1. Navigate to the frontend directory:
+   ```
+   cd frontend
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. Install dependencies:
+   ```
+   npm install
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Start the frontend development server:
+   ```
+   npm start
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Demo Credentials
+- **Student**: student@gmail.com | student123
+- **Faculty**: staff@gmail.com | staff123
+- **Admin**: admin@gmail.com | admin123
 
-## Learn More
+## API Endpoints
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Authentication
+- POST /api/auth/register - Register a new user
+- POST /api/auth/login - Login user
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Users
+- GET /api/users - Get all users (admin only)
+- GET /api/users/:id - Get user by ID
+- PUT /api/users/:id - Update user
+- DELETE /api/users/:id - Delete user (admin only)
 
-### Code Splitting
+### Subjects
+- POST /api/subjects - Create subject (admin/faculty)
+- GET /api/subjects - Get all subjects
+- GET /api/subjects/:id - Get subject by ID
+- PUT /api/subjects/:id - Update subject (admin/faculty)
+- DELETE /api/subjects/:id - Delete subject (admin only)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Attendance
+- POST /api/attendance - Mark attendance (faculty)
+- GET /api/attendance - Get attendance records
+- GET /api/attendance/student/:studentId - Get student attendance
+- PUT /api/attendance/:id - Update attendance (faculty)
 
-### Analyzing the Bundle Size
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```
+Smart Attendance System/
+├── Backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── userController.js
+│   │   ├── subjectController.js
+│   │   └── attendanceController.js
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   └── roleMiddleware.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Subject.js
+│   │   └── Attendance.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── userRoutes.js
+│   │   ├── subjectRoutes.js
+│   │   └── attendanceRoutes.js
+│   ├── server.js
+│   └── package.json
+└── frontend/
+    ├── public/
+    ├── src/
+    │   ├── api.js
+    │   ├── App.js
+    │   ├── components/
+    │   │   ├── Header.js
+    │   │   ├── ProtectedRoute.js
+    │   │   └── Sidebar.js
+    │   ├── pages/
+    │   │   ├── Login.js
+    │   │   ├── Attendance.js
+    │   │   └── ... (other pages)
+    │   └── styles/
+    └── package.json
+```
 
-### Making a Progressive Web App
+## Usage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+1. Start the backend server
+2. Start the frontend development server
+3. Open http://localhost:3000 in your browser
+4. Login with demo credentials
+5. Navigate through the application based on your role
 
-### Advanced Configuration
+## Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-### Deployment
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is licensed under the ISC License.

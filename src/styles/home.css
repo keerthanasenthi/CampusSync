@@ -1,0 +1,110 @@
+.home-wrapper {
+  padding: 40px;
+  background: #f8fafc;
+}
+
+/* ===============================
+   TOP CARD
+================================ */
+
+.home-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  margin-bottom: 50px;
+}
+
+.home-image img {
+  width: 280px;
+  height: auto;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.home-content h1 {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.home-content p {
+  font-size: 16px;
+  color: #6b7280;
+  max-width: 500px;
+}
+
+/* ===============================
+   FEATURE CARDS
+================================ */
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.feature-card {
+  padding: 28px;
+  color: white;
+  min-height: 180px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* COLORS */
+.green {
+  background: #16a34a;
+}
+
+.yellow {
+  background: #facc15;
+  color: #1f2937;
+}
+
+.blue {
+  background: #4f46e5;
+}
+
+.pink {
+  background: #ec4899;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1024px) {
+  .feature-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .home-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .feature-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .home-image img {
+    width: 100%;
+  }
+}

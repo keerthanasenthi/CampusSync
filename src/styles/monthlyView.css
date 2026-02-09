@@ -1,0 +1,21 @@
+.monthly-page {
+  padding: 40px;
+  text-align: center;
+}
+
+.monthly-page table {
+  width: 70%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.monthly-page th,
+.monthly-page td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.monthly-page th {
+  background: #4f46e5;
+  color: white;
+}

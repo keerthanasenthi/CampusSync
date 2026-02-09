@@ -1,0 +1,116 @@
+/* ===============================
+   ADMIN DASHBOARD
+================================ */
+
+.dashboard-content {
+  padding: 100px 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* ===============================
+   TITLE
+================================ */
+
+.dashboard-content h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.admin-subtitle {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* ===============================
+   STATS GRID
+================================ */
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* ===============================
+   CARD BASE
+================================ */
+
+.admin-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 36px 20px;
+  text-align: center;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===============================
+   ICON
+================================ */
+
+.admin-icon {
+  font-size: 52px;
+  margin-bottom: 14px;
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.admin-card h3 {
+  font-size: 17px;
+  color: #6b7280;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.admin-number {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+/* ===============================
+   STAFF CARD
+================================ */
+
+.admin-card.staff {
+  border-top: 6px solid #4f46e5;
+}
+
+.admin-card.staff .admin-number {
+  color: #4f46e5;
+}
+
+/* ===============================
+   STUDENT CARD
+================================ */
+
+.admin-card.students {
+  border-top: 6px solid #22c55e;
+}
+
+.admin-card.students .admin-number {
+  color: #16a34a;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .dashboard-content {
+    padding: 90px 20px;
+  }
+
+  .admin-number {
+    font-size: 34px;
+  }
+}

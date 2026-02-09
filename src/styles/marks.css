@@ -1,0 +1,221 @@
+/* ==================================
+   FORCE CONTENT BELOW FIXED HEADER
+================================== */
+
+.dashboard-content.marks-container {
+  padding-top: 120px !important;   /* FIX for fixed header overlap */
+}
+
+/* =========================
+   MARKS PAGE
+========================= */
+
+.marks-container {
+  padding: 16px 0;
+  background: #f9fafb;
+  box-sizing: border-box;
+}
+
+.marks-container h1 {
+  margin: 0 0 12px 0;
+  padding: 0 16px;
+  color: #1f2937;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   STUDENT INFO BAR
+========================= */
+
+.student-name {
+  background: #f3f4f6;
+  padding: 8px 14px;
+  margin-bottom: 16px;
+  color: #374151;
+  font-size: 13px;
+  border-left: 4px solid #4f46e5;
+}
+
+/* =========================
+   SUMMARY CARDS
+========================= */
+
+.marks-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  padding: 0 16px;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #4f46e5;
+  text-align: center;
+}
+
+.summary-label {
+  font-size: 11px;
+  color: #6b7280;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.summary-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* =========================
+   TABLE SECTION
+========================= */
+
+.marks-table-section {
+  background: #ffffff;
+  padding: 16px;
+  margin: 0 16px 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.marks-table-section h3 {
+  margin: 0 0 14px 0;
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.marks-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.marks-table thead {
+  background: #eef2ff;
+}
+
+.marks-table th {
+  padding: 8px 10px;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  font-size: 13px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.marks-table td {
+  padding: 8px 10px;
+  font-size: 13px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.marks-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* =========================
+   CELLS
+========================= */
+
+.subject-name {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.marks-cell {
+  text-align: center;
+  color: #374151;
+  font-weight: 500;
+}
+
+.total-marks {
+  text-align: center;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+/* =========================
+   GRADE BADGE
+========================= */
+
+.grade-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: white;
+  background: #10b981;
+}
+
+/* =========================
+   GRADE INFO
+========================= */
+
+.grade-section {
+  background: #f9fafb;
+  padding: 16px;
+  margin: 0 16px;
+  border-radius: 8px;
+  border-left: 4px solid #6366f1;
+}
+
+.grade-section h3 {
+  margin: 0 0 10px 0;
+  color: #1f2937;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.grade-info {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 6px;
+  color: #374151;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================
+   NO DATA
+========================= */
+
+.no-data {
+  text-align: center;
+  padding: 40px 16px;
+  color: #9ca3af;
+}
+
+.no-data p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .marks-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .marks-container h1 {
+    font-size: 20px;
+  }
+
+  .marks-table th,
+  .marks-table td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,270 @@
+/* ===============================
+   FIX HEADER OVERLAP (CRITICAL)
+================================ */
+
+.manage-users-page {
+  padding-top: 140px !important; /* 🔥 FORCE BELOW HEADER */
+}
+
+/* Page Title */
+.manage-users-page .page-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #1f2937;
+  position: relative;
+  z-index: 5;
+}
+
+
+
+/* ===============================
+   MANAGE USERS PAGE
+================================ */
+
+.manage-users-container {
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* ===============================
+   PAGE TITLE
+================================ */
+
+.manage-users-container h1 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+/* ===============================
+   STAFF / STUDENT TABS
+================================ */
+
+.user-tabs {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+/* STAFF TAB */
+.user-tab.staff {
+  padding: 8px 22px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  color: #1d4ed8;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.user-tab.staff:hover {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.5);
+}
+
+.user-tab.staff.active {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  box-shadow: 0 8px 22px rgba(29, 78, 216, 0.6);
+}
+
+/* STUDENT TAB */
+.user-tab.student {
+  padding: 8px 22px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+  color: #6d28d9;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.user-tab.student:hover {
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  color: white;
+  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.5);
+}
+
+.user-tab.student.active {
+  background: linear-gradient(135deg, #6d28d9, #5b21b6);
+  color: white;
+  box-shadow: 0 8px 22px rgba(91, 33, 182, 0.6);
+}
+
+/* ===============================
+   INPUT FORM
+================================ */
+
+.user-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.user-form input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 2px solid #d1d5db;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.user-form input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* ===============================
+   ADD BUTTONS
+================================ */
+
+/* ADD STAFF */
+.add-staff-btn {
+  padding: 10px 26px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 14px rgba(34, 197, 94, 0.45);
+}
+
+.add-staff-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(34, 197, 94, 0.65);
+}
+
+/* ADD STUDENT */
+.add-student-btn {
+  padding: 10px 26px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 14px rgba(79, 70, 229, 0.45);
+}
+
+.add-student-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.65);
+}
+
+/* ===============================
+   TABLE
+================================ */
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.users-table thead {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+.users-table th {
+  padding: 16px;
+  text-align: left;
+  font-size: 14px;
+  color: white;
+  font-weight: 800;
+}
+
+.users-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #1f2937;
+}
+
+.users-table tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* EDIT */
+.btn-edit {
+  padding: 7px 18px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #fde68a, #f59e0b);
+  color: #78350f;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(245, 158, 11, 0.4);
+}
+
+.btn-edit:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 18px rgba(245, 158, 11, 0.6);
+}
+
+/* DELETE */
+.btn-delete {
+  padding: 7px 18px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #f43f5e, #dc2626);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(220, 38, 38, 0.45);
+}
+
+.btn-delete:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 18px rgba(220, 38, 38, 0.65);
+}
+
+/* ===============================
+   EMPTY STATE
+================================ */
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #9ca3af;
+  font-size: 16px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .user-form {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
+
