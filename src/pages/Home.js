@@ -1,55 +1,67 @@
 import studentsImg from "../assets/students.jpg";
 import "../styles/home.css";
+import { Link } from "react-router-dom";
 
 function Home() {
   return (
     <div className="home-wrapper">
 
-      {/* TOP CARD WITH IMAGE */}
-      <div className="home-card">
-        <div className="home-image">
-          <img src={studentsImg} alt="Students" />
-        </div>
-
-        <div className="home-content">
+      {/* HERO SECTION */}
+      <section className="hero-section">
+        <div className="hero-text">
           <h1>CampusSync</h1>
           <p>
-            A modern solution for managing attendance digitally with analytics,
-            reports, and role-based access.
+            A complete College ERP system to manage attendance, academics,
+            and administration with secure role-based access.
           </p>
-        </div>
-      </div>
 
-      {/* FEATURE CARDS */}
-      <div className="feature-cards">
-        <div className="feature-card green">
+          <div className="hero-buttons">
+            <Link to="/login" className="primary-btn">
+              Get Started
+            </Link>
+            <Link to="/about" className="secondary-btn">
+              Learn More
+            </Link>
+          </div>
+        </div>
+
+        <div className="hero-image">
+          <img src={studentsImg} alt="ERP Illustration" />
+        </div>
+      </section>
+
+      {/* FEATURES SECTION */}
+      <section className="features-section">
+
+        <div className="feature-card card1">
           <h3>📊 Smart Attendance</h3>
           <p>
-            Mark and manage attendance digitally with real-time updates and accuracy.
+            Subject-wise digital attendance tracking with real-time updates.
           </p>
         </div>
 
-        <div className="feature-card yellow">
+        <div className="feature-card card2">
           <h3>📚 Student Records</h3>
           <p>
-            Maintain complete student data including attendance percentage and reports.
+            Maintain academic records, performance analytics, and reports.
           </p>
         </div>
 
-        <div className="feature-card blue">
+        <div className="feature-card card3">
           <h3>🧑‍🏫 Staff Dashboard</h3>
           <p>
-            Staff can mark attendance, manage students, and download reports.
+            Faculty can manage subjects, attendance, and marks efficiently.
           </p>
         </div>
 
-        <div className="feature-card pink">
+        <div className="feature-card card4">
           <h3>🎓 Admin Control</h3>
           <p>
-            Admin can manage staff, students, and monitor the entire system.
+            Complete control over users, subject allocation, and operations.
           </p>
         </div>
-      </div>
+
+      </section>
 
     </div>
   );

@@ -13,7 +13,7 @@ function Header() {
 
   return (
     <header className="header">
-      <h2 className="logo">CampusSync</h2>
+      <h2 className="logo">Integrated Campus Management Platform</h2>
 
       <nav className="nav-links">
         <Link to="/">Home</Link>
